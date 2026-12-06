@@ -23,7 +23,7 @@ struct CustomFontView: View {
                 Toggle(isOn: $fontChange) {
                     IconLabel(icon: "textformat", text: "Custom Font")
                 }
-                .tint(.accent)
+                .tint(.dropblue)
                 #if !os(visionOS)
                     .onChange(of: fontChange) { _ in
                         if #available(iOS 18.0, macOS 26, *) {
@@ -72,7 +72,7 @@ struct CustomFontView: View {
 
             Section {
                 Toggle("Disable Editing Custom Font from Shortcuts", isOn: $disableEditFontFamilyFromShortcuts)
-                    .tint(.accent)
+                    .tint(.dropblue)
             }
         }
         .animation(.default, value: fontChange)
