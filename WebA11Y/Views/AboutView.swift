@@ -34,7 +34,20 @@ struct AboutView: View {
                     destination: URL(string: "https://github.com/Cizzuk/WebA11Y")!,
                     label: {
                         IconLabel(icon: "ladybug", text: "Source")
-                    })
+                    }
+                )
+                .contextMenu {
+                    Link(
+                        destination: URL(string: "https://github.com/Cizzuk/WebA11Y")!,
+                        label: {
+                            Text("GitHub")
+                        })
+                    Link(
+                        destination: URL(string: "https://forgejo.cizzuk.net/Cizzuk/WebA11Y")!,
+                        label: {
+                            Text("Forgejo")
+                        })
+                }
                 Link(
                     destination: URL(string: "https://i.cizzuk.net/privacy/")!,
                     label: {
