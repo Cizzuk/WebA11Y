@@ -561,6 +561,21 @@
 					"-framework",
 					WebKit,
 				);
+				"OTHER_LDFLAGS[sdk=iphoneos*]" = (
+					"$(inherited)",
+					"-weak_framework",
+					DeclaredAgeRange,
+				);
+				"OTHER_LDFLAGS[sdk=iphonesimulator*]" = (
+					"$(inherited)",
+					"-weak_framework",
+					DeclaredAgeRange,
+				);
+				"OTHER_LDFLAGS[sdk=macosx*]" = (
+					"$(inherited)",
+					"-weak_framework",
+					DeclaredAgeRange,
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsg0o0.safariweba11y;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
@@ -612,6 +627,21 @@
 					SafariServices,
 					"-framework",
 					WebKit,
+				);
+				"OTHER_LDFLAGS[sdk=iphoneos*]" = (
+					"$(inherited)",
+					"-weak_framework",
+					DeclaredAgeRange,
+				);
+				"OTHER_LDFLAGS[sdk=iphonesimulator*]" = (
+					"$(inherited)",
+					"-weak_framework",
+					DeclaredAgeRange,
+				);
+				"OTHER_LDFLAGS[sdk=macosx*]" = (
+					"$(inherited)",
+					"-weak_framework",
+					DeclaredAgeRange,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsg0o0.safariweba11y;
 				PRODUCT_NAME = "$(TARGET_NAME)";
