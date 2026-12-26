@@ -27,7 +27,7 @@ struct CustomCSSView: View {
                 Toggle(isOn: $insertCSS) {
                     IconLabel(icon: "curlybraces", text: "Custom CSS")
                 }
-                .tint(.accent)
+                .tint(.dropblue)
                 #if !os(visionOS)
                     .onChange(of: insertCSS) { _ in
                         if #available(iOS 18.0, macOS 26, *) {
@@ -58,7 +58,7 @@ struct CustomCSSView: View {
 
             Section {
                 Toggle("Disable Editing Custom CSS from Shortcuts", isOn: $disableEditCustomCSSFromShortcuts)
-                    .tint(.accent)
+                    .tint(.dropblue)
             }
         }
         .animation(.default, value: insertCSS)

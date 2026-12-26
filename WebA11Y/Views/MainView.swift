@@ -48,7 +48,7 @@ struct MainView: View {
                     Toggle(isOn: $boldText) {
                         IconLabel(icon: "bold", text: "Bold Text")
                     }
-                    .tint(.accent)
+                    .tint(.dropblue)
                     #if !os(visionOS)
                         .onChange(of: boldText) { _ in
                             if #available(iOS 18.0, macOS 26, *) {
@@ -68,7 +68,7 @@ struct MainView: View {
                     Toggle(isOn: $buttonShape) {
                         IconLabel(icon: "underline", text: "Button Shape")
                     }
-                    .tint(.accent)
+                    .tint(.dropblue)
                     #if !os(visionOS)
                         .onChange(of: buttonShape) { _ in
                             if #available(iOS 18.0, macOS 26, *) {
@@ -88,7 +88,7 @@ struct MainView: View {
                     Toggle(isOn: $blockAnimations) {
                         IconLabel(icon: "circle.dotted.and.circle", text: "Block Animations")
                     }
-                    .tint(.accent)
+                    .tint(.dropblue)
                     #if !os(visionOS)
                         .onChange(of: blockAnimations) { _ in
                             if #available(iOS 18.0, macOS 26, *) {
